@@ -10,34 +10,13 @@
     * { box-sizing:border-box; margin:0; padding:0; font-family:'Poppins', sans-serif; }
     body { background: radial-gradient(circle at top, #0b0d10, #000); color:#f8f8f8; overflow-x:hidden; }
     a { text-decoration:none; }
-
-    header {
-      background: linear-gradient(135deg, #ffc107, #ff6f00);
-      text-align:center;
-      padding:50px 20px;
-      box-shadow:0 5px 20px rgba(0,0,0,0.5);
-    }
+    header { background: linear-gradient(135deg, #ffc107, #ff6f00); text-align:center; padding:50px 20px; box-shadow:0 5px 20px rgba(0,0,0,0.5); }
     header h1 { font-size:3rem; font-weight:700; text-transform:uppercase; text-shadow:0 0 10px #ffc107; }
     header p { font-size:1.2rem; margin-top:10px; opacity:0.95; }
 
-    .hero {
-      position: relative;
-      height: 90vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      background: url('https://i.pinimg.com/originals/f7/4d/81/f74d81a96743516f5b4e6a6fd94bdc35.jpg') no-repeat center center/cover;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      top:0; left:0; width:100%; height:100%;
-      background: rgba(0,0,0,0.5);
-    }
-    .hero-content {
-      position: relative; z-index:2; padding:20px; max-width:800px; animation: fadeInUp 1.2s ease forwards;
-    }
+    .hero { position: relative; height: 90vh; display: flex; align-items: center; justify-content: center; text-align: center; background: url('https://i.pinimg.com/originals/f7/4d/81/f74d81a96743516f5b4e6a6fd94bdc35.jpg') no-repeat center center/cover; }
+    .hero::after { content:""; position:absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); }
+    .hero-content { position: relative; z-index:2; padding:20px; max-width:800px; animation: fadeInUp 1.2s ease forwards; }
     @keyframes fadeInUp { from { opacity:0; transform: translateY(40px); } to { opacity:1; transform: translateY(0); } }
     .hero-content h2 { font-size:2.8rem; color:#ffc107; text-shadow:0 0 15px #ffc107; margin-bottom:15px; }
     .hero-content p { font-size:1.2rem; color:#e0e0e0; line-height:1.6; margin-bottom:20px; }
@@ -87,4 +66,43 @@
 
   <!-- Coaching Benefits -->
   <section>
-    <h2 class="section-title">
+    <h2 class="section-title">Coaching Benefits</h2>
+    <ul>
+      <li>🎯 Master Build‑up & Passing Precision</li>
+      <li>🧠 Tactical Intelligence & Reading Opponents</li>
+      <li>⚙️ Optimal Squad Builds for Your Playstyle</li>
+      <li>🔥 WL Mental Focus & Composure Training</li>
+      <li>📊 Detailed Match Analysis & Feedback</li>
+    </ul>
+  </section>
+
+  <!-- Booking Section (Formspree) -->
+  <section class="booking">
+    <h2 class="section-title">Book Your Coaching Session</h2>
+    <form action="https://formspree.io/f/mnqkzyla" method="POST">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="text" name="platform" placeholder="Platform (PC/PS/Xbox)" required>
+      <textarea name="message" placeholder="Skill Level / Questions" rows="4"></textarea>
+      <input type="submit" value="Request Coaching">
+    </form>
+    <p style="margin-top:15px;">💳 Pay via Cash App to start coaching:<br>
+      <strong>Cash App Username:</strong> $YawOduro6<br>
+      <a href="#" onclick="alert('Send payment to $YawOduro6 via Cash App')" class="btn">Pay Now</a>
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2 class="section-title">Contact & Socials</h2>
+    <p><strong>Email:</strong> <a href="mailto:oduroyaw213@gmail.com">oduroyaw213@gmail.com</a></p>
+    <p><strong>Instagram:</strong> <a href="https://www.instagram.com/fhn_yaw07" target="_blank">@fhn_yaw07</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FHN_Yaw07 | FIFA Coaching | Built for the Greatest ⚽</p>
+  </footer>
+
+</body>
+</html>
